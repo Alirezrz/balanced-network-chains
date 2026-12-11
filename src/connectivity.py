@@ -2,6 +2,9 @@ import torch
 from pymonntorch import *
 from conex import *
 
+
+
+
 class RandomConnectivity(Behavior):
     def initialize(self, synapses):
         p = self.parameter("p", 1.0)
